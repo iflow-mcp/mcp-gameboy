@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { startStdioServer } from './server/stdio';
 import { startSseServer } from './server/sse';
 import dotenv from 'dotenv';

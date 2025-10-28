@@ -1,8 +1,11 @@
 {
-  "name": "mcp-gameboy",
+  "name": "@iflow-mcp/mcp-gameboy",
   "version": "1.0.0",
   "description": "A gameboy emulator for LLM's",
   "main": "index.js",
+  "bin": {
+    "mcp-gameboy": "dist/index.js"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.10.2",
     "@types/multer": "^1.4.12",
